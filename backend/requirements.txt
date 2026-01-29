@@ -1,0 +1,16 @@
+flask
+flask-cors
+pandas
+numpy
+scikit-learn
+sqlalchemy
+psycopg2-binary
+pdfplumber
+spacy
+joblib
+streamlit
+requests
+
+reportlab
+matplotlib
+

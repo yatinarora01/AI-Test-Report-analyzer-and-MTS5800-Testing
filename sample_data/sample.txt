@@ -1,0 +1,3 @@
+Optical power low. High attenuation detected.
+Latency observed above threshold.
+Packet loss recorded on interface.
