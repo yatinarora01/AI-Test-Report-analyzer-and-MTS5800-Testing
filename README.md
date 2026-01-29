@@ -6,3 +6,5 @@ python backend/app.py
 
 ## Run Dashboard
 streamlit run dashboard/dashboard.py
+
+CHAT GPT LINK : https://chatgpt.com/share/697b0e29-6548-8007-871c-8e27279051ba
